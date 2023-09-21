@@ -2,7 +2,7 @@
 
 ## Вспомогательные классы
 
-* Nullable и NullableM
+* [Nullable и NullableM](https://github.com/andreymulik/sdp/wiki/Nullable-%D0%B8-NullableM)
 * Estimate и EstimateM
 * Forceable и ForceableM
 * Bordered и BorderedM
