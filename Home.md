@@ -1,10 +1,6 @@
-# Русский подраздел Wiki
+# SDP
 
-## Вспомогательные классы
+Documentation is available in the following languages:
 
-* Nullable и NullableM
-* Estimate и EstimateM
-* Forceable и ForceableM
-* Bordered и BorderedM
-* Shape и Index
-* Unboxed
+* Russian
+* English
