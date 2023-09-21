@@ -6,11 +6,11 @@
 
 `Nullable` - special case of `NullableM`.
 
-## Историческая справка
+## Historical reference
 
 The `Nullable` class was separated from `Linear` in `sdp-0.2`, and `NullableM` from `LinearM` in `sdp-0.3`.
 
-## API классов
+## API
 
 |Method|Nullable|Added|NullableM|Added|
 |------|--------|:---:|---------|:---:|
