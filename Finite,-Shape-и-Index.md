@@ -85,7 +85,7 @@
 |rangeBounds|Возвращает минимальные границы, в которых могут находиться все указанные индексы|sdp-0.2||
 |extendBounds|Расширяет границы, чтобы в них попадал указанный индекс|sdp-0.2||
 |unsafeIndex|Преобразует число в n-ый индекс в границах `defaultBounds n`|sdp-0.2||
-|unsafeIndex'|`unsafeIndex` для `Integer`|sdp-0.2||
+|unsafeIndex'|`unsafeIndex` для `Integer`|sdp-0.3||
 |isEmpty|Проверяет, что в указанных границах нет ни одного элемента|sdp-0.2||
 |inBounds|Аналогична последовательной проверке на `isEmpty`, `isUnderflow` и `isOverflow`|sdp-0.2||
 |isOverflow|Проверяет, что элемент выходит за верхнюю границу|sdp-0.2||
