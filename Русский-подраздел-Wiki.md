@@ -6,5 +6,5 @@
 * [Estimate и EstimateM](https://github.com/andreymulik/sdp/wiki/Estimate-и-EstimateM)
 * [Forceable и ForceableM](https://github.com/andreymulik/sdp/wiki/Forceable-и-ForceableM)
 * [Bordered и BorderedM](https://github.com/andreymulik/sdp/wiki/Bordered-и-BorderedM)
-* Shape и Index
+* [Finite,-Shape-и-Index](https://github.com/andreymulik/sdp/wiki/Finite,-Shape-и-Index)
 * Unboxed
