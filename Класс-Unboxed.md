@@ -19,8 +19,8 @@
 
 Здесь описаны вспомогательные операции, добавленные в `sdp-0.2` и `sdp-0.2.1`. 6 из них устарели, и поэтому зачёркнуты.
 
-|Каноничная операция|Описание|Вариации|
-|-------------------|--------|--------|
+|Каноничная операция|Вариации|
+|-------------------|--------|
 |sizeof##|sizeof, sizeof#, psizeof, psizeof#|
 |chunkof##|chunkof, chunkof#, pchunkof, pchunkof#|
 |offsetof##|offsetof, offsetof#, poffsetof, poffsetof#|
@@ -40,39 +40,39 @@
 
 |Метод|Описание|Добавлен|Перемещён|Устарел|Заменён|
 |-----|--------|:------:|:-------:|:-----:|:-----:|
-|sizeof||sdp-0.2|sdp-0.3:SDP.Unboxed|||
-|sizeof#||sdp-0.2|sdp-0.3:SDP.Unboxed|||
-|`(!>#)`||sdp-0.2||sdp-0.3|readUnboxed#|
-|writeByteArray#||sdp-0.2||sdp-0.3|writeUnboxed#|
-|fillByteArray#||sdp-0.2||sdp-0.3|fillUnboxed#|
-|copyUnboxed#||sdp-0.2|sdp-0.3:SDP.Unboxed||copyUnboxed##|
-|copyUnboxedM#||sdp-0.2|sdp-0.3:SDP.Unboxed||copyUnboxedM##|
-|hashUnboxedWith||sdp-0.2||||
-|newUnboxed||sdp-0.2||||
-|newUnboxed'||sdp-0.2||||
-|`(!#)`||sdp-0.2||||
-|filler||sdp-0.3||||
-|offsetof##||sdp-0.3||||
-|sizeof##||sdp-0.3||||
-|chunkof##||sdp-0.3||||
-|eqUnboxed##||sdp-0.3||||
-|indexUnboxedOff#||sdp-0.3||||
-|readUnboxed#||sdp-0.3||||
-|readUnboxedOff#||sdp-0.3||||
-|writeUnboxed#||sdp-0.3||||
-|writeUnboxedOff#||sdp-0.3||||
-|fillUnboxed#||sdp-0.3||||
-|fillUnboxedOff#||sdp-0.3||||
-|newUnboxed#||sdp-0.3||||
-|copyUnboxed##||sdp-0.3||||
-|copyUnboxedM##||sdp-0.3||||
-|sortUnboxed#||sdp-0.3||||
-|fromOrdered#||sdp-0.3||||
-|toOrdered#||sdp-0.3||||
-|sumUnboxed#||sdp-0.3||||
-|productUnboxed#||sdp-0.3||||
-|maximumUnboxed#||sdp-0.3||||
-|minimumUnboxed#||sdp-0.3||||
+|sizeof|Получить размер массива элементов указанного типа в байтах по количеству элементов|sdp-0.2|sdp-0.3:SDP.Unboxed|||
+|sizeof#|См. sizeof|sdp-0.2|sdp-0.3:SDP.Unboxed|||
+|`(!>#)`|Прочитать значение изменяемого массива по индексу|sdp-0.2||sdp-0.3|readUnboxed#|
+|writeByteArray#|Записать значение в изменяемый массив по индексу|sdp-0.2||sdp-0.3|writeUnboxed#|
+|fillByteArray#|Заполнить массив указанной длины данным значением|sdp-0.2||sdp-0.3|fillUnboxed#|
+|copyUnboxed#|Переписать указанный фрагмент неизменяемого массива в изменяемый|sdp-0.2|sdp-0.3:SDP.Unboxed||copyUnboxed##|
+|copyUnboxedM#|Переписать указанный фрагмент одного изменяемого массива в другой|sdp-0.2|sdp-0.3:SDP.Unboxed||copyUnboxedM##|
+|hashUnboxedWith|Вычислить hash with salt - аналогична `Data.Hashable.hashByteArrayWithSalt`|sdp-0.2||||
+|newUnboxed|Создать новый массив, инициализированный значением по умолчанию|sdp-0.2||||
+|newUnboxed'|Создать новый массив, инициализированный данным значением|sdp-0.2||||
+|`(!#)`|Прочитать значение неизменяемого массива по индексу|sdp-0.2||||
+|filler|Стандартный заполнитель (значение по умолчанию)|sdp-0.3||||
+|offsetof##|Получить смещение в байтах относительно начала массива, необходимое для обращения к элементу с указанным индексом|sdp-0.3||||
+|sizeof##|См. sizeof|sdp-0.3||||
+|chunkof##|Получить минимальный (в байтах и элементах) размер пачки элементов|sdp-0.3||||
+|eqUnboxed##|Сравнить фрагменты двух массивов одинаковой длины|sdp-0.3||||
+|indexUnboxedOff#|Прочитать элемент неизменяемого массива по смещению в байтах|sdp-0.3||||
+|readUnboxed#|См. `(!#)`|sdp-0.3||||
+|readUnboxedOff#|Прочитать элемент изменяемого массива по смещению в байтах|sdp-0.3||||
+|writeUnboxed#|См. writeByteArray#|sdp-0.3||||
+|writeUnboxedOff#|Записать значение в изменяемый массив по смещению в байтах|sdp-0.3||||
+|fillUnboxed#|См. fillByteArray#|sdp-0.3||||
+|fillUnboxedOff#|Заполнить массив указанной длины данным значением - со смещением|sdp-0.3||||
+|newUnboxed#|Заполнить массив значением по умолчанию.|sdp-0.3||||
+|copyUnboxed##|См. copyUnboxed#|sdp-0.3||||
+|copyUnboxedM##|См. copyUnboxedM#|sdp-0.3||||
+|sortUnboxed#|Отсортировать переданный массив|sdp-0.3||||
+|prepareSort#|Подготовить данные к сортировке, например, числа со знаком для поразрядной сортировки|sdp-0.3||||
+|restoreSort#|Восстановить данные после сортировки, например, числа со знаком после поразрядной сортировки|sdp-0.3||||
+|sumUnboxed#|Реализация `sum` для примитивного массива|sdp-0.3||||
+|productUnboxed#|Реализация `product` для примитивного массива|sdp-0.3||||
+|maximumUnboxed#|Реализация `maximum` для примитивного массива|sdp-0.3||||
+|minimumUnboxed#|Реализация `minimum` для примитивного массива|sdp-0.3||||
 
 ### Модуль `SDP.Unboxed`
 
