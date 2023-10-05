@@ -4,7 +4,16 @@
 
 ## Историческая справка
 
-Изначально `Unboxed` задумывался как упрощённая версия `Storable`. Просто не получилось.
+Изначально `Unboxed` задумывался как упрощённая версия `Storable`.
+
+Класс `Unboxed`, мягко говоря, не лучший пример дизайна: из 11 добавленных в `sdp-0.2` методов класса до `sdp-0.4` доживут только 4.
+
+* Функции `(!>#)`, `writeByteArray#` и `fillByteArray#` были переименованы в `sdp-0.3`. Варианты с историческими названиями переместятся из класса в модуль в `sdp-0.4`, а после - окончательно удалены.
+* Функции `sizeof`, `sizeof#`, `copyUnboxed#` и `copyUnboxedM#` были перемещены в модуль в `sdp-0.3` - их заменят `sizeof##`, `copyUnboxed##` и `copyUnboxedM##`. Оригинальные функции остаются в `sdp`.
+
+Функции `fromProxy` и `fromProxy1` в `sdp-0.3` перемещены в `SDP.Proxy`, который экспортируется в т.ч. модулем `SDP.Unboxed`.
+
+В `sdp-0.2` и `sdp-0.2.1` в модуль `SDP.Unboxed` добавлялись вспомогательные операции, в т.ч. сомнительной полезности. `sdp-0.3` приводит их к единому виду.
 
 ## API
 
@@ -54,11 +63,11 @@
 |pnewUnboxed||sdp-0.2||||
 |pcopyUnboxed||sdp-0.2||||
 |pcopyUnboxedM||sdp-0.2||||
-|fromProxy||sdp-0.2||||
+|fromProxy||sdp-0.2|SDP.Proxy|||
 |pnewUnboxed1||sdp-0.2||||
 |pcopyUnboxed1||sdp-0.2||||
 |pcopyUnboxedM1||sdp-0.2||||
-|fromProxy1||sdp-0.2||||
+|fromProxy1||sdp-0.2|SDP.Proxy|||
 |cloneUnboxed#||sdp-0.2.1||||
 |cloneUnboxedM#||sdp-0.2.1||||
 |thawUnboxed#||sdp-0.2.1||||
