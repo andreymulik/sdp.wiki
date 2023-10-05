@@ -13,7 +13,26 @@
 
 Функции `fromProxy` и `fromProxy1` в `sdp-0.3` перемещены в `SDP.Proxy`, который экспортируется в т.ч. модулем `SDP.Unboxed`.
 
-В `sdp-0.2` и `sdp-0.2.1` в модуль `SDP.Unboxed` добавлялись вспомогательные операции, в т.ч. сомнительной полезности. `sdp-0.3` приводит их к единому виду.
+В `sdp-0.2` и `sdp-0.2.1` в модуль `SDP.Unboxed` добавлялись вспомогательные операции, в т.ч. сомнительной полезности. `sdp-0.3` приводит их к единому виду. Для удобства, они были отдельно описаны в разделе "Вспомогательные операции".
+
+## Вспомогательные операции
+
+Здесь описаны вспомогательные операции, добавленные в `sdp-0.2` и `sdp-0.2.1`. 6 из них устарели, и поэтому зачёркнуты.
+
+|Каноничная операция|Описание|Вариации|
+|-------------------|--------|--------|
+|sizeof##||sizeof, sizeof#, psizeof, psizeof#|
+|chunkof##||chunkof, chunkof#, pchunkof, pchunkof#|
+|offsetof##||offsetof, offsetof#, poffsetof, poffsetof#|
+|newUnboxed||pnewUnboxed, ~pnewUnboxed1~|
+|copyUnboxed##||copyUnboxed#, pcopyUnboxed, ~pcopyUnboxed1~|
+|copyUnboxedM##||copyUnboxedM#, copyUnboxedM##, pcopyUnboxedM, ~pcopyUnboxedM1~|
+|cloneUnboxed##||cloneUnboxed#, ~cloneUnboxed1#~, pcloneUnboxed, ~pcloneUnboxed1~|
+|cloneUnboxedM#||pcloneUnboxedM, ~pcloneUnboxedM1~|
+|thawUnboxed#||pthawUnboxed|
+|freezeUnboxed#||pfreezeUnboxed|
+|concat#||pconcat|
+|eqUnboxed##||bytewiseEqUnboxed##, peqUnboxed|
 
 ## API
 
@@ -64,9 +83,9 @@
 |pcopyUnboxed||sdp-0.2||||
 |pcopyUnboxedM||sdp-0.2||||
 |fromProxy||sdp-0.2|SDP.Proxy|||
-|pnewUnboxed1||sdp-0.2||||
-|pcopyUnboxed1||sdp-0.2||||
-|pcopyUnboxedM1||sdp-0.2||||
+|pnewUnboxed1||sdp-0.2||sdp-0.3||
+|pcopyUnboxed1||sdp-0.2||sdp-0.3||
+|pcopyUnboxedM1||sdp-0.2||sdp-0.3||
 |fromProxy1||sdp-0.2|SDP.Proxy|||
 |cloneUnboxed#||sdp-0.2.1||||
 |cloneUnboxedM#||sdp-0.2.1||||
@@ -77,9 +96,9 @@
 |pcloneUnboxedM||sdp-0.2.1||||
 |pthawUnboxed||sdp-0.2.1||||
 |pfreezeUnboxed||sdp-0.2.1||||
-|pcloneUnboxed1||sdp-0.2.1||||
-|cloneUnboxed1#||sdp-0.2.1||||
-|pcloneUnboxedM1||sdp-0.2.1||||
+|pcloneUnboxed1||sdp-0.2.1||sdp-0.3||
+|cloneUnboxed1#||sdp-0.2.1||sdp-0.3||
+|pcloneUnboxedM1||sdp-0.2.1||sdp-0.3||
 |lzero#||sdp-0.2.1||||
 |single#||sdp-0.2.1||||
 |fromList#||sdp-0.2.1||||
@@ -94,8 +113,10 @@
 |radixSortUnboxed#||sdp-0.3||||
 |copyUnboxed#||sdp-0.3||||
 |copyUnboxedM#||sdp-0.3||||
+|cloneUnboxedM##||sdp-0.3||||
 |offsetof||sdp-0.3||||
 |chunkof||sdp-0.3||||
+|chunkof#||sdp-0.3||||
 |offsetof#||sdp-0.3||||
 |cloneUnboxed##||sdp-0.3||||
 |pchunkof||sdp-0.3||||
