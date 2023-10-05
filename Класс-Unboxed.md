@@ -21,18 +21,18 @@
 
 |Каноничная операция|Описание|Вариации|
 |-------------------|--------|--------|
-|sizeof##||sizeof, sizeof#, psizeof, psizeof#|
-|chunkof##||chunkof, chunkof#, pchunkof, pchunkof#|
-|offsetof##||offsetof, offsetof#, poffsetof, poffsetof#|
-|newUnboxed||pnewUnboxed, ~pnewUnboxed1~|
-|copyUnboxed##||copyUnboxed#, pcopyUnboxed, ~pcopyUnboxed1~|
-|copyUnboxedM##||copyUnboxedM#, copyUnboxedM##, pcopyUnboxedM, ~pcopyUnboxedM1~|
-|cloneUnboxed##||cloneUnboxed#, ~cloneUnboxed1#~, pcloneUnboxed, ~pcloneUnboxed1~|
-|cloneUnboxedM#||pcloneUnboxedM, ~pcloneUnboxedM1~|
-|thawUnboxed#||pthawUnboxed|
-|freezeUnboxed#||pfreezeUnboxed|
-|concat#||pconcat|
-|eqUnboxed##||bytewiseEqUnboxed##, peqUnboxed|
+|sizeof##|sizeof, sizeof#, psizeof, psizeof#|
+|chunkof##|chunkof, chunkof#, pchunkof, pchunkof#|
+|offsetof##|offsetof, offsetof#, poffsetof, poffsetof#|
+|newUnboxed|pnewUnboxed, ~pnewUnboxed1~|
+|copyUnboxed##|copyUnboxed#, pcopyUnboxed, ~pcopyUnboxed1~|
+|copyUnboxedM##|copyUnboxedM#, copyUnboxedM##, pcopyUnboxedM, ~pcopyUnboxedM1~|
+|cloneUnboxed##|cloneUnboxed#, ~cloneUnboxed1#~, pcloneUnboxed, ~pcloneUnboxed1~|
+|cloneUnboxedM#|pcloneUnboxedM, ~pcloneUnboxedM1~|
+|thawUnboxed#|pthawUnboxed|
+|freezeUnboxed#|pfreezeUnboxed|
+|concat#|pconcat|
+|eqUnboxed##|bytewiseEqUnboxed##, peqUnboxed|
 
 ## API
 
