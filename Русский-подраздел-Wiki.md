@@ -8,3 +8,17 @@
 * [Bordered и BorderedM](https://github.com/andreymulik/sdp/wiki/Bordered-и-BorderedM)
 * [Finite, Shape и Index](https://github.com/andreymulik/sdp/wiki/Finite,-Shape-и-Index)
 * [Unboxed](https://github.com/andreymulik/sdp/wiki/Класс-Unboxed)
+
+## Основные классы
+
+* Sequence и SequenceM
+* Linear и LinearM
+* Map и MapM
+* Indexed и IndexedM
+
+## Дополнительные классы
+
+* Set и SetWith
+* Sort и SortM
+* Zip и ZipM
+* Scan
