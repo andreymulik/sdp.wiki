@@ -13,6 +13,7 @@
 
 * Sequence и SequenceM
 * Linear и LinearM
+* Split и SplitM
 * Map и MapM
 * Indexed и IndexedM
 
