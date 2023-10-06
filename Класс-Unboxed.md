@@ -23,12 +23,12 @@
 |-------------------|--------|
 |sizeof##|sizeof, sizeof#, psizeof, psizeof#|
 |chunkof##|chunkof, chunkof#, pchunkof, pchunkof#|
-|offsetof##|offsetof, offsetof#, poffsetof, poffsetof#|
+|indexof##|indexof, indexof#, pindexof, pindexof#|
 |newUnboxed|pnewUnboxed, ~pnewUnboxed1~|
 |copyUnboxed##|copyUnboxed#, pcopyUnboxed, ~pcopyUnboxed1~|
 |copyUnboxedM##|copyUnboxedM#, copyUnboxedM##, pcopyUnboxedM, ~pcopyUnboxedM1~|
 |cloneUnboxed##|cloneUnboxed#, ~cloneUnboxed1#~, pcloneUnboxed, ~pcloneUnboxed1~|
-|cloneUnboxedM#|pcloneUnboxedM, ~pcloneUnboxedM1~|
+|cloneUnboxedM##|cloneUnboxedM#, pcloneUnboxedM, ~pcloneUnboxedM1~|
 |thawUnboxed#|pthawUnboxed|
 |freezeUnboxed#|pfreezeUnboxed|
 |concat#|pconcat|
@@ -52,7 +52,8 @@
 |newUnboxed'|Создать новый массив, инициализированный данным значением|sdp-0.2||||
 |`(!#)`|Прочитать значение неизменяемого массива по индексу|sdp-0.2||||
 |filler|Стандартный заполнитель (значение по умолчанию)|sdp-0.3||||
-|offsetof##|Получить смещение в байтах относительно начала массива, необходимое для обращения к элементу с указанным индексом|sdp-0.3||||
+|offsetof##|Получить смещение в байтах относительно начала массива элемента с указанным индексом|sdp-0.3||||
+|indexof##|Получить индекс элемента с указанным смещением|sdp-0.3||||
 |sizeof##|См. sizeof|sdp-0.3||||
 |chunkof##|Получить минимальный (в байтах и элементах) размер пачки элементов|sdp-0.3||||
 |eqUnboxed##|Сравнить фрагменты двух массивов одинаковой длины|sdp-0.3||||
@@ -82,11 +83,11 @@
 |pnewUnboxed||sdp-0.2|||
 |pcopyUnboxed||sdp-0.2|||
 |pcopyUnboxedM||sdp-0.2|||
-|fromProxy||sdp-0.2|SDP.Proxy||
+|fromProxy||sdp-0.2|в SDP.Proxy||
 |pnewUnboxed1||sdp-0.2||sdp-0.3|
 |pcopyUnboxed1||sdp-0.2||sdp-0.3|
 |pcopyUnboxedM1||sdp-0.2||sdp-0.3|
-|fromProxy1||sdp-0.2|SDP.Proxy||
+|fromProxy1||sdp-0.2|в SDP.Proxy||
 |cloneUnboxed#||sdp-0.2.1|||
 |cloneUnboxedM#||sdp-0.2.1|||
 |thawUnboxed#||sdp-0.2.1|||
@@ -124,4 +125,8 @@
 |poffsetof#||sdp-0.3|||
 |poffsetof||sdp-0.3|||
 |peqUnboxed||sdp-0.3|||
+|sizeof||sdp-0.3|из класса Unboxed||
+|sizeof#||sdp-0.3|из класса Unboxed||
+|copyUnboxed#||sdp-0.3|из класса Unboxed||
+|copyUnboxedM#||sdp-0.3|из класса Unboxed||
 |targetByteOrder||sdp-0.3|||
