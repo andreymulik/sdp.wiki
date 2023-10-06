@@ -7,4 +7,4 @@
 * [Forceable и ForceableM](https://github.com/andreymulik/sdp/wiki/Forceable-и-ForceableM)
 * [Bordered и BorderedM](https://github.com/andreymulik/sdp/wiki/Bordered-и-BorderedM)
 * [Finite, Shape и Index](https://github.com/andreymulik/sdp/wiki/Finite,-Shape-и-Index)
-* Unboxed
+* [Unboxed](https://github.com/andreymulik/sdp/wiki/Класс-Unboxed)
