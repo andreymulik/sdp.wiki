@@ -11,7 +11,7 @@
 
 ## Основные классы
 
-* Sequence и SequenceM
+* [Sequence и SequenceM](https://github.com/andreymulik/sdp/wiki/Sequence-и-SequenceM)
 * Linear и LinearM
 * Split и SplitM
 * Map и MapM
